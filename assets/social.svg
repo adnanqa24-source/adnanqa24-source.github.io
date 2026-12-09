@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#133831"/>
+  <g fill="none" stroke="#8cb5a5" opacity=".65">
+    <circle cx="930" cy="300" r="138"/>
+    <circle cx="930" cy="300" r="96"/>
+    <ellipse cx="930" cy="300" rx="185" ry="63" transform="rotate(-32 930 300)"/>
+    <ellipse cx="930" cy="300" rx="185" ry="63" transform="rotate(32 930 300)"/>
+  </g>
+  <circle cx="930" cy="300" r="9" fill="#e1f2ac"/>
+  <path d="M90 153h65" stroke="#e1f2ac" stroke-width="4"/>
+  <text x="85" y="293" fill="#fffaf0" font-family="Georgia, serif" font-size="104">Adnan Umer</text>
+  <text x="91" y="366" fill="#e1f2ac" font-family="system-ui,sans-serif" font-size="32">Quality engineering · Automation · AI evaluation</text>
+  <text x="91" y="471" fill="#e0ede5" font-family="system-ui,sans-serif" font-size="26">100+ Automated E2E Tests · 5,000+ Migration Records Tested</text>
+</svg>

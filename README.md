@@ -1,11 +1,11 @@
 # Adnan Umer — QA engineering portfolio
 
-Static portfolio covering automation frameworks, API validation, Jenkins delivery, RAG evaluation and academic research.
+Static GitHub Pages portfolio with seven engineering case studies, a professional profile and a downloadable CV.
 
 ## Local preview
 
-Run `python3 -m http.server 8000` from this directory and open http://localhost:8000/. No installation or build step is required.
+Run `python3 -m http.server 8000` from this directory and open [localhost:8000](http://localhost:8000/). The site needs no installation or build step.
 
 ## Maintenance
 
-Edit `index.html` for content and styles. Replace `Adnan-Umer-CV.pdf` when the finalized CV changes. Verify the CV download, navigation and mobile layout before deploying through GitHub Pages.
+Edit content and metadata in `index.html`, layouts in `styles.css` and shared graphics in `assets/`. If the social graphic changes, export `assets/social.svg` to `assets/social.png` at 1200 × 630. Replace `Adnan-Umer-CV.pdf` when the finalized CV changes. Check navigation, case-study links and the CV download before releasing through GitHub Pages.
