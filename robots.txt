@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://adnanqa24-source.github.io/sitemap.xml
